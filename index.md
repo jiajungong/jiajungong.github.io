@@ -106,15 +106,6 @@ His research focuses on network security and privacy. He studies what encrypted 
 * Reviewer for Knowledge-Based Systems (KBS), 2026
 * Reviewer for Journal of Information Security and Applications (JISA), 2026
 * Reviewer for EAI SecureComm, 2023
-  
-  
-## <span aria-hidden="true">📚</span> Teaching {#teaching}
-
-* TA for COMP 4451: Game Programming. (2020-2021 Fall)
-* TA for COMP 2711: Discrete Mathematical Tools for Computer Science. (2019-2020 Fall)
-* TA for COMP 3632: Principles of Cybersecurity. (2018-2019 Fall)
-* TA for COMP 4632: Practicing Cybersecurity: Attacks and Countermeasures. (2017-2018 Spring)
-
 
 ## <span id="working-experience" aria-hidden="true">💼</span> Employment {#employment}
 
@@ -128,14 +119,16 @@ His research focuses on network security and privacy. He studies what encrypted 
 
 {% include education.html %}
 
+## <span aria-hidden="true">📚</span> Teaching {#teaching}
+
+* TA for COMP 4451: Game Programming. (2020-2021 Fall)
+* TA for COMP 2711: Discrete Mathematical Tools for Computer Science. (2019-2020 Fall)
+* TA for COMP 3632: Principles of Cybersecurity. (2018-2019 Fall)
+* TA for COMP 4632: Practicing Cybersecurity: Attacks and Countermeasures. (2017-2018 Spring)
 
 ## <span aria-hidden="true">🛠️</span> Skills {#skills}
 
 * Programming Skills: &nbsp;Python &nbsp; Golang &nbsp; C++
 * English Tests: &nbsp;IELTS 7.5 &nbsp; CET6 594
-  
-<div class="visitormap"> 
-<script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=NTFqy9jChMYtd8NdhPCa94zBt-ci4mIYmcKgF3D4tXA&cl=ffffff&w=a"></script>
-</div>
 
 <p style="margin: 1.5em 0 0; color: #7a8288; font-size: 0.75em; text-align: right;">Last Update: December 2, 2026</p>

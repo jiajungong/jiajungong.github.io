@@ -1,11 +1,13 @@
+{% assign homepage_path = '' %}
+{% if page.url != '/' %}{% assign homepage_path = '/' | relative_url %}{% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav" aria-label="Homepage sections">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ '/#top' | relative_url }}">Homepage</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ homepage_path }}#top">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ homepage_path }}{{ link.url }}">{{ link.title | escape }}</a></li>
           {% endfor %}
         </ul>
         {% if site.data.navigation.main.size > 0 %}
