@@ -1,22 +1,19 @@
-{% include base_path %}
-
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        {% if site.data.navigation.main.size > 0 %}<button><div class="navicon"></div></button>{% endif %}
+      <nav id="site-nav" class="greedy-nav" aria-label="Homepage sections">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ '/#top' | relative_url }}">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a></li>
           {% endfor %}
         </ul>
-        {% if site.data.navigation.main.size > 0 %}<ul class="hidden-links hidden"></ul>{% endif %}
+        {% if site.data.navigation.main.size > 0 %}
+          <button type="button" class="hidden" aria-label="More sections" aria-controls="more-sections" aria-expanded="false">
+            <span class="navicon" aria-hidden="true"></span>
+          </button>
+          <ul id="more-sections" class="hidden-links hidden"></ul>
+        {% endif %}
       </nav>
     </div>
   </div>

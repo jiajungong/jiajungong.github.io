@@ -5,10 +5,15 @@ title: ""
 excerpt: ""
 ---
 
+**Jiajun Gong** is an Assistant Researcher at [Pengcheng Laboratory](https://www.pcl.ac.cn/) in Shenzhen, China. He received his Ph.D. in Computer Science and Engineering from the [Hong Kong University of Science and Technology](https://hkust.edu.hk/) in 2022. From 2023 to 2025, he was a Research Fellow at the [School of Computing, National University of Singapore](https://www.comp.nus.edu.sg/).
+
+His research focuses on network security and privacy. He studies what encrypted traffic reveals about the websites people visit and the mobile apps they use, and designs low-latency defenses against website fingerprinting. His work also covers backdoor defenses for multimodal models. He has published five first-author papers and one corresponding-author paper across USENIX Security, IEEE S&P, IEEE TIFS, and IEEE TDSC.
+
 Working Experience
 ======
 * **Assistant Researcher** in Pengcheng Laboratory, Shenzhen, China, 2025.04 - present.
-* **Research Fellow** in School of Computing, National University of Singapore, Singapore, 2023.03 - 2025.01.
+* **Research Fellow** at the School of Computing, National University of Singapore, Singapore, 2023.03 - 2025.01.<br>
+  Postdoctoral research supervised by [Ee-Chien Chang](https://www.comp.nus.edu.sg/~changec/).
 
 
 Projects
@@ -44,7 +49,7 @@ Publications
 * [TIFS 2026] 
 **"TrapFlow: Controllable Website Fingerprinting Defense via Dynamic Backdoor Learning".**
 Siyuan Liang, **Jiajun Gong\* (Corresponding author)**, Tianmeng Fang, Aishan Liu, Tao Wang, Xiaochun Cao, Dacheng Tao, and Ee-Chien Chang.
-*IEEE Transactions on Information Forensics and Security.* *(CCF-A)*
+*IEEE Transactions on Information Forensics and Security.* *(CCF-A)*{:.ccf-rank}
 [[Paper]](https://ieeexplore.ieee.org/document/11395327/)
 [[Code]](https://github.com/LiangSiyuan21/TrapFlow)
 [[Dataset]](https://drive.google.com/drive/folders/1e6zkKfLWB1ZJyiCvDqHH-dQ9XdCMXuxb?usp=sharing)
@@ -52,7 +57,7 @@ Siyuan Liang, **Jiajun Gong\* (Corresponding author)**, Tianmeng Fang, Aishan Li
 * [TDSC 2025] 
 **"WFCAT: Augmenting Website Fingerprinting with Channel-wise Attention on Timing Features".**
 **Jiajun Gong (First author)**, Wei Cai, Siyuan Liang, Zhong Guan, Tao Wang, and Ee-Chien Chang. 
-*IEEE Transactions on Dependable and Secure Computing.* *(CCF-A)*
+*IEEE Transactions on Dependable and Secure Computing.* *(CCF-A)*{:.ccf-rank}
 [[Paper]](https://ieeexplore.ieee.org/abstract/document/11146805/)
 [[Code]](https://github.com/websitefingerprinting/wfcat)
 [[Dataset]](https://drive.google.com/drive/folders/1_lbFwd2vpSuJpiDDsvsbj9DyjdcCXHoF?usp=sharing)
@@ -60,21 +65,21 @@ Siyuan Liang, **Jiajun Gong\* (Corresponding author)**, Tianmeng Fang, Aishan Li
 * [TIFS 2025] 
 **"FOADA: Toward Robust Open-World Mobile App Fingerprinting".**
 **Jiajun Gong (First author)**, Guotao Meng, Wei Cai, Siyuan Liang, Tao Wang, and Ee-Chien Chang. 
-*IEEE Transactions on Information Forensics and Security.* *(CCF-A)*
+*IEEE Transactions on Information Forensics and Security.* *(CCF-A)*{:.ccf-rank}
 [[Paper]](https://ieeexplore.ieee.org/abstract/document/11080009)
 [[Code]](https://github.com/websitefingerprinting/app_fingerprinting)
 
 * [TIFS 2023] 
 **"WFDefProxy: Real World Implementation and Evaluation of Website Fingerprinting Defenses".**
 **Jiajun Gong (First author)**, Wuqi Zhang, Charles Zhang, Tao Wang. 
-*IEEE Transactions on Information Forensics and Security.* *(CCF-A)*
+*IEEE Transactions on Information Forensics and Security.* *(CCF-A)*{:.ccf-rank}
 [[Paper]](https://ieeexplore.ieee.org/abstract/document/10295524)
 [[Code]](https://github.com/websitefingerprinting/wfdef)
 
 * [S&P 2022] 
 **"Surakav: Generating Realistic Traces for a Strong Website Fingerprinting Defense".**
 **Jiajun Gong (First author)**, Wuqi Zhang, Charles Zhang, Tao Wang.
-*In the 43rd IEEE Symposium on Security and Privacy.* *(CCF-A)*
+*In the 43rd IEEE Symposium on Security and Privacy.* *(CCF-A)*{:.ccf-rank}
 [[Paper]](https://jiajungong.github.io/files/sp22-surakav.pdf) 
 [[Slides]](https://jiajungong.github.io/files/sp22-surakav-slides.pdf)
 [[Code]](https://github.com/websitefingerprinting/surakav-imp)
@@ -82,7 +87,7 @@ Siyuan Liang, **Jiajun Gong\* (Corresponding author)**, Tianmeng Fang, Aishan Li
 
 * [USENIX 2020] **"Zero-delay Lightweight Defenses against Website Fingerprinting".**
 **Jiajun Gong (First author)**, Tao Wang.
-*In the 29th USENIX Security Symposium.* *(CCF-A)*
+*In the 29th USENIX Security Symposium.* *(CCF-A)*{:.ccf-rank}
 [[Paper]](https://jiajungong.github.io/files/usenix20-zero-delay-defenses.pdf)
 [[Slides]](https://jiajungong.github.io/files/security20-gong-slides.pdf)
 [[Code]](https://github.com/websitefingerprinting/WebsiteFingerprinting)
@@ -135,15 +140,8 @@ Teaching
 
 Education
 ======
-* Ph.D. in Department of Computer Science and Engineering, *the Hong Kong University of Science and Technology*, 2017.09 - 2022.12. 
-  * GPA 4.06/4.3 
-  * Core courses: Cryptography and Security (A+), Theory of Computation (A+), Computer Networks (A+), Machine Learning (A-)
-* B.S. in College of Elite of Education, *Nanjing University of Science and Technology*, 2013.09 - 2017.06.
-  * GPA 3.82/4.0 (1/64)
-  * Core courses: Mathematical Analysis (94), Advanced Algebra (98), Operating System (94)
-* Visiting student in Department of Computer Science and Engineering, *the Australian National University*, 2015.07 - 2016.11.
-  * Awarded CSC Scholarships by Chinese Scholarship Council
-  * GPA 4.0/4.0
+
+{% include education.html %}
 
 
 Skills
@@ -155,4 +153,4 @@ Skills
 <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=NTFqy9jChMYtd8NdhPCa94zBt-ci4mIYmcKgF3D4tXA&cl=ffffff&w=a"></script>
 </div>
 
-<p style="margin: 1.5em 0 0; color: #7a8288; font-size: 0.75em; text-align: right;">Last Update: August 30, 2026</p>
+<p style="margin: 1.5em 0 0; color: #7a8288; font-size: 0.75em; text-align: right;">Last Update: December 2, 2026</p>

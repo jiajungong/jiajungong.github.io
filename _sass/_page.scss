@@ -5,7 +5,7 @@
 #main {
   @include container;
   @include clearfix;
-  margin-top: 2em;
+  margin-top: 1em;
   padding-left: 1em;
   padding-right: 1em;
   animation: intro 0.3s both;
@@ -104,6 +104,57 @@
   blockquote + .small {
     margin-top: -1.5em;
     padding-left: 1.25rem;
+  }
+}
+
+.ccf-rank {
+  color: #b42318;
+  font-weight: bold;
+}
+
+.education-list {
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    display: grid;
+    grid-template-columns: 8.5rem 5.5rem minmax(0, 1fr);
+    gap: 0 1rem;
+    align-items: start;
+    padding: 0.8rem 0;
+    border-top: 1px solid $border-color;
+  }
+
+  .education__dates {
+    white-space: nowrap;
+  }
+
+  .education__logo img {
+    display: block;
+    width: 100%;
+    height: 2.75rem;
+    object-fit: contain;
+  }
+
+  .education__details p {
+    margin: 0.2em 0 0;
+  }
+
+  @include breakpoint(max-width $small) {
+    > li {
+      grid-template-columns: 4.5rem minmax(0, 1fr);
+    }
+
+    .education__logo {
+      grid-column: 1;
+      grid-row: 1 / span 2;
+    }
+
+    .education__dates,
+    .education__details {
+      grid-column: 2;
+    }
   }
 }
 

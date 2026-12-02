@@ -5,68 +5,52 @@
 *
 */
 
-var $nav = $('#site-nav');
-var $btn = $('#site-nav button');
-var $vlinks = $('#site-nav .visible-links');
-var $hlinks = $('#site-nav .hidden-links');
+(function () {
+  var $nav = $('#site-nav');
+  var $button = $nav.find('button');
+  var $visible = $nav.find('.visible-links');
+  var $overflow = $nav.find('.hidden-links');
+  if (!$button.length) return;
 
-var breaks = [];
+  function setExpanded(expanded) {
+    $button.attr('aria-expanded', String(expanded)).toggleClass('close', expanded);
+    $overflow.toggleClass('hidden', !expanded);
+  }
 
-function updateNav() {
+  function updateNav() {
+    $overflow.children().appendTo($visible);
+    $button.addClass('hidden');
+    setExpanded(false);
 
-  var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
+    var width = $nav.width();
+    if ($visible.outerWidth() <= width) return;
 
-  // The visible list is overflowing the nav
-  if($vlinks.width() > availableSpace) {
-
-    // Record the width of the list
-    breaks.push($vlinks.width());
-
-    // Move item to the hidden list
-    $vlinks.children().last().prependTo($hlinks);
-
-    // Show the dropdown btn
-    if($btn.hasClass('hidden')) {
-      $btn.removeClass('hidden');
-    }
-
-  // The visible list is not overflowing
-  } else {
-
-    // There is space for another item in the nav
-    if(availableSpace > breaks[breaks.length-1]) {
-
-      // Move the item to the visible list
-      $hlinks.children().first().appendTo($vlinks);
-      breaks.pop();
-    }
-
-    // Hide the dropdown btn if hidden list is empty
-    if(breaks.length < 1) {
-      $btn.addClass('hidden');
-      $hlinks.addClass('hidden');
+    $button.removeClass('hidden');
+    var available = width - $button.outerWidth(true);
+    while ($visible.outerWidth() > available && $visible.children().length > 1) {
+      $visible.children().last().prependTo($overflow);
     }
   }
 
-  // Keep counter updated
-  $btn.attr("count", breaks.length);
+  $button.on('click', function () {
+    setExpanded($overflow.hasClass('hidden'));
+  });
 
-  // Recur if the visible list is still overflowing the nav
-  if($vlinks.width() > availableSpace) {
-    updateNav();
-  }
+  $nav.on('click', 'a', function () {
+    setExpanded(false);
+  });
 
-}
+  $nav.on('keydown', function (event) {
+    if (event.key === 'Escape' && !$overflow.hasClass('hidden')) {
+      setExpanded(false);
+      $button.focus();
+    }
+  });
 
-// Window listeners
+  $(document).on('click focusin', function (event) {
+    if (!$nav[0].contains(event.target)) setExpanded(false);
+  });
 
-$(window).resize(function() {
+  $(window).on('resize', updateNav);
   updateNav();
-});
-
-$btn.on('click', function() {
-  $hlinks.toggleClass('hidden');
-  $(this).toggleClass('close');
-});
-
-updateNav();
+})();
