@@ -1,4 +1,4 @@
-- dates: "2017.09 – 2022.12"
+- dates: "2017.09–2022.12"
   program: "Ph.D. in Computer Science and Engineering"
   school: "The Hong Kong University of Science and Technology"
   url: "https://hkust.edu.hk/"
@@ -9,14 +9,14 @@
     - name: "Tao Wang"
       url: "https://www.cs.sfu.ca/~taowang/"
 
-- dates: "2013.09 – 2017.06"
+- dates: "2013.09–2017.06"
   program: "B.S., College of Elite of Education"
   school: "Nanjing University of Science and Technology"
   url: "https://www.njust.edu.cn/"
   logo: "njust.svg"
 
-- dates: "2015.07 – 2016.11"
-  program: "Visiting Student, Department of Computer Science and Engineering"
+- dates: "2015.07–2016.11"
+  program: "Visiting Student in Computer Science and Engineering (CSC Program)"
   school: "The Australian National University"
   url: "https://www.anu.edu.au/"
   logo: "anu.svg"

@@ -107,54 +107,93 @@
   }
 }
 
+.page--home {
+  @include breakpoint($large) {
+    padding-right: 0;
+  }
+
+  .page__content > h2 {
+    margin: 1em 0 0.5em;
+    padding: 0;
+    border: 0;
+    font-size: 1.2em;
+  }
+
+  .page__content > p {
+    margin-bottom: 0.5em;
+  }
+
+  .page__content > ul {
+    margin-top: 0.5em;
+    padding-inline-start: 2em;
+  }
+
+  @include breakpoint(max-width $small) {
+    .publication-list {
+      padding-inline-start: 1.8em;
+    }
+  }
+}
+
 .ccf-rank {
   color: #b42318;
   font-weight: bold;
 }
 
-.education-list {
-  margin: 0 0 1.5em;
-  padding: 0;
-  list-style: none;
+.cv-table {
+  border: 0;
+  font-size: 1em;
 
-  > li {
-    display: grid;
-    grid-template-columns: 8.5rem 5.5rem minmax(0, 1fr);
-    gap: 0 1rem;
-    align-items: start;
-    padding: 0.8rem 0;
-    border-top: 1px solid $border-color;
+  thead {
+    @extend .visually-hidden;
   }
 
-  .education__dates {
+  td {
+    padding: 0.25rem 0.33rem;
+    border: 0;
+    border-bottom: 1px solid $light-gray;
+    vertical-align: top;
+  }
+
+  td:first-child {
+    width: 8.67rem;
     white-space: nowrap;
-  }
-
-  .education__logo img {
-    display: block;
-    width: 100%;
-    height: 2.75rem;
-    object-fit: contain;
-  }
-
-  .education__details p {
-    margin: 0.2em 0 0;
+    font-variant-numeric: tabular-nums;
   }
 
   @include breakpoint(max-width $small) {
-    > li {
-      grid-template-columns: 4.5rem minmax(0, 1fr);
+    &, tbody, tr, td {
+      display: block;
     }
 
-    .education__logo {
-      grid-column: 1;
-      grid-row: 1 / span 2;
+    tbody tr {
+      padding: 0.35rem 0;
+      border-bottom: 1px solid $light-gray;
     }
 
-    .education__dates,
-    .education__details {
-      grid-column: 2;
+    td {
+      padding: 0;
+      border: 0;
     }
+
+    td:first-child {
+      width: auto;
+      font-size: 0.9em;
+    }
+  }
+}
+
+.education__logo {
+  display: inline-block;
+  margin-right: 0.15em;
+  vertical-align: -0.3em;
+
+  img {
+    display: block;
+    width: auto;
+    height: 1.4rem;
+    max-width: 3.9rem;
+    object-fit: contain;
   }
 }
 

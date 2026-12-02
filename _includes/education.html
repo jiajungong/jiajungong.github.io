@@ -1,15 +1,17 @@
-<ul class="education-list">
-  {% for entry in site.data.education %}
-    <li>
-      <span class="education__dates">{{ entry.dates }}</span>
-      <a class="education__logo" href="{{ entry.url }}"><img src="{{ entry.logo | prepend: '/images/education/' | relative_url }}" alt="{{ entry.school | escape }}"></a>
-      <div class="education__details">
-        <strong>{{ entry.program | escape }}</strong><br>
-        <em>{{ entry.school | escape }}</em>
-        {% if entry.supervisors %}
-          <p>Supervised by {% for person in entry.supervisors %}{% unless forloop.first %} and {% endunless %}<a href="{{ person.url }}">{{ person.name | escape }}</a>{% endfor %}.</p>
-        {% endif %}
-      </div>
-    </li>
-  {% endfor %}
-</ul>
+<table class="cv-table education-list" aria-labelledby="education">
+  <thead><tr><th scope="col">Dates</th><th scope="col">Education</th></tr></thead>
+  <tbody>
+    {% for entry in site.data.education %}
+      <tr>
+        <td>{{ entry.dates }}</td>
+        <td>
+          <a class="education__logo" href="{{ entry.url }}"><img src="{{ entry.logo | prepend: '/images/education/' | relative_url }}" alt="{{ entry.school | escape }}"></a>
+          {{ entry.program | escape }}, <em>{{ entry.school | escape }}</em>
+          {% if entry.supervisors %}
+            <br><em>Supervised by {% for person in entry.supervisors %}{% unless forloop.first %} and {% endunless %}<a href="{{ person.url }}">{{ person.name | escape }}</a>{% endfor %}.</em>
+          {% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
