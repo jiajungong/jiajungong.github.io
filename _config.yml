@@ -81,7 +81,9 @@ analytics:
 # Site Author
 author:
   name             : "Jiajun GONG (Aaron)"
-  avatar           : "avatar.jpg"
+  avatar           : "avatar-480.jpg"
+  avatar_width     : 480
+  avatar_height    : 600
   bio              : "Assistant Researcher, Pengcheng Laboratory"
   location         : "Shenzhen, China"
   employer         :

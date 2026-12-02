@@ -5,7 +5,7 @@
       <tr>
         <td>{{ entry.dates }}</td>
         <td>
-          <a class="education__logo" href="{{ entry.url }}"><img src="{{ entry.logo | prepend: '/images/education/' | relative_url }}" alt="{{ entry.school | escape }}"></a>
+          <a class="education__logo" href="{{ entry.url }}"><img src="{{ entry.logo | prepend: '/images/education/' | relative_url }}" alt="{{ entry.school | escape }}" width="{{ entry.logo_width }}" height="{{ entry.logo_height }}"></a>
           {{ entry.program | escape }}, <em>{{ entry.school | escape }}</em>
           {% if entry.supervisors %}
             <br><em>Supervised by {% for person in entry.supervisors %}{% unless forloop.first %} and {% endunless %}<a href="{{ person.url }}">{{ person.name | escape }}</a>{% endfor %}.</em>

@@ -14,7 +14,7 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+<div id="main"{% if page.url == '/' %} class="home-content"{% endif %} role="main">
   {% include sidebar.html %}
 
   <article class="page{% if page.url == '/' %} page--home{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">

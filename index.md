@@ -111,8 +111,8 @@ His research focuses on network security and privacy. He studies what encrypted 
 
 | Dates | Appointment |
 | --- | --- |
-| 2025.04–present | [![Pengcheng Laboratory]({{ '/images/employment/pcl.png' | relative_url }})](https://www.pcl.ac.cn/){:.employment__logo} Assistant Researcher, *Pengcheng Laboratory, Shenzhen, China* |
-| 2023.03–2025.01 | [![National University of Singapore]({{ '/images/employment/nus.png' | relative_url }})](https://www.nus.edu.sg/){:.employment__logo} Research Fellow, *School of Computing, National University of Singapore, Singapore*<br>*Postdoctoral research supervised by [Ee-Chien Chang](https://www.comp.nus.edu.sg/~changec/).* |
+| 2025.04–present | <a class="employment__logo" href="https://www.pcl.ac.cn/"><img src="{{ '/images/employment/pcl.png' | relative_url }}" alt="Pengcheng Laboratory" width="126" height="126"></a> Assistant Researcher, *Pengcheng Laboratory, Shenzhen, China* |
+| 2023.03–2025.01 | <a class="employment__logo" href="https://www.nus.edu.sg/"><img src="{{ '/images/employment/nus.png' | relative_url }}" alt="National University of Singapore" width="249" height="122"></a> Research Fellow, *School of Computing, National University of Singapore, Singapore*<br>*Postdoctoral research supervised by [Ee-Chien Chang](https://www.comp.nus.edu.sg/~changec/).* |
 {: .cv-table aria-labelledby="employment"}
 
 ## <span aria-hidden="true">📖</span> Education {#education}

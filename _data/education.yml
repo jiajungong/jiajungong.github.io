@@ -3,6 +3,8 @@
   school: "The Hong Kong University of Science and Technology"
   url: "https://hkust.edu.hk/"
   logo: "hkust.svg"
+  logo_width: 187
+  logo_height: 60
   supervisors:
     - name: "Charles Zhang"
       url: "https://cse.hkust.edu.hk/~charlesz/"
@@ -13,10 +15,14 @@
   program: "B.S., College of Elite of Education"
   school: "Nanjing University of Science and Technology"
   url: "https://www.njust.edu.cn/"
-  logo: "njust.svg"
+  logo: "njust-96.png"
+  logo_width: 96
+  logo_height: 96
 
 - dates: "2015.07–2016.11"
   program: "Visiting Student in Computer Science and Engineering (CSC Program)"
   school: "The Australian National University"
   url: "https://www.anu.edu.au/"
   logo: "anu.svg"
+  logo_width: 213
+  logo_height: 75

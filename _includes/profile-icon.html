@@ -1,0 +1,4 @@
+{% assign icon = site.data.profile_icons[include.name] %}
+<svg class="profile-icon profile-icon--{{ include.name }}" width="20" height="16" viewBox="{{ icon.view_box }}" aria-hidden="true" focusable="false">
+  <path d="{{ icon.path }}" transform="scale(1 -1)"/>
+</svg>
