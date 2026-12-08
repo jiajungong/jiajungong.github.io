@@ -40,37 +40,37 @@ His research focuses on network security and privacy. He studies what encrypted 
    [[Paper]](https://ieeexplore.ieee.org/document/11395327/)
    [[Code]](https://github.com/LiangSiyuan21/TrapFlow)
    [[Dataset]](https://drive.google.com/drive/folders/1e6zkKfLWB1ZJyiCvDqHH-dQ9XdCMXuxb?usp=sharing)
-2. **<span class="publication-author">Jiajun Gong</span> (First author)**, Wei Cai, Siyuan Liang, Zhong Guan, Tao Wang, and Ee-Chien Chang.
+2. **<span class="publication-author">Jiajun Gong</span>**, Wei Cai, Siyuan Liang, Zhong Guan, Tao Wang, and Ee-Chien Chang.
    "WFCAT: Augmenting Website Fingerprinting with Channel-wise Attention on Timing Features".
    *IEEE Transactions on Dependable and Secure Computing (TDSC)*, 2025. *(CCF-A)*{:.ccf-rank}
    [[Paper]](https://ieeexplore.ieee.org/abstract/document/11146805/)
    [[Code]](https://github.com/websitefingerprinting/wfcat)
    [[Dataset]](https://drive.google.com/drive/folders/1_lbFwd2vpSuJpiDDsvsbj9DyjdcCXHoF?usp=sharing)
-3. **<span class="publication-author">Jiajun Gong</span> (First author)**, Guotao Meng, Wei Cai, Siyuan Liang, Tao Wang, and Ee-Chien Chang.
+3. **<span class="publication-author">Jiajun Gong</span>**, Guotao Meng, Wei Cai, Siyuan Liang, Tao Wang, and Ee-Chien Chang.
    "FOADA: Toward Robust Open-World Mobile App Fingerprinting".
    *IEEE Transactions on Information Forensics and Security (TIFS)*, 2025. *(CCF-A)*{:.ccf-rank}
    [[Paper]](https://ieeexplore.ieee.org/abstract/document/11080009)
    [[Code]](https://github.com/websitefingerprinting/app_fingerprinting)
-4. **<span class="publication-author">Jiajun Gong</span> (First author)**, Wuqi Zhang, Charles Zhang, Tao Wang.
+4. **<span class="publication-author">Jiajun Gong</span>**, Wuqi Zhang, Charles Zhang, Tao Wang.
    "WFDefProxy: Real World Implementation and Evaluation of Website Fingerprinting Defenses".
    *IEEE Transactions on Information Forensics and Security (TIFS)*, 2023. *(CCF-A)*{:.ccf-rank}
    [[Paper]](https://ieeexplore.ieee.org/abstract/document/10295524)
    [[Code]](https://github.com/websitefingerprinting/wfdef)
-5. **<span class="publication-author">Jiajun Gong</span> (First author)**, Wuqi Zhang, Charles Zhang, Tao Wang.
+5. **<span class="publication-author">Jiajun Gong</span>**, Wuqi Zhang, Charles Zhang, Tao Wang.
    "Surakav: Generating Realistic Traces for a Strong Website Fingerprinting Defense".
    *43rd IEEE Symposium on Security and Privacy (S&P)*, 2022. *(CCF-A)*{:.ccf-rank}
    [[Paper]](https://jiajungong.github.io/files/sp22-surakav.pdf)
    [[Slides]](https://jiajungong.github.io/files/sp22-surakav-slides.pdf)
    [[Code]](https://github.com/websitefingerprinting/surakav-imp)
    [[Dataset]](https://drive.google.com/drive/folders/1UnyVpJld2W2J2RcE7WDnGDpilvr8JiwL?usp=sharing)
-6. **<span class="publication-author">Jiajun Gong</span> (First author)**, Tao Wang.
+6. **<span class="publication-author">Jiajun Gong</span>**, Tao Wang.
    "Zero-delay Lightweight Defenses against Website Fingerprinting".
    *29th USENIX Security Symposium (USENIX Security)*, 2020. *(CCF-A)*{:.ccf-rank}
    [[Paper]](https://jiajungong.github.io/files/usenix20-zero-delay-defenses.pdf)
    [[Slides]](https://jiajungong.github.io/files/security20-gong-slides.pdf)
    [[Code]](https://github.com/websitefingerprinting/WebsiteFingerprinting)
    [[Dataset]](https://drive.google.com/file/d/1SsQjsg7dZBg7C7kv6UmosqU3PR8dqNG2/view?usp=sharing)
-7. Siyuan Liang, Kuanrong Liu, **<span class="publication-author">Jiajun Gong</span> (Third author)**, Jiawei Liang, Yuan Xun, Ee-Chien Chang, Xiaochun Cao.
+7. Siyuan Liang, Kuanrong Liu, **<span class="publication-author">Jiajun Gong</span>**, Jiawei Liang, Yuan Xun, Ee-Chien Chang, Xiaochun Cao.
    "Unlearning backdoor threats: Enhancing backdoor defense in multimodal contrastive learning via local token unlearning".
    *Workshop at the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR Workshop)*, 2024. *(Distinguished Paper Award)*
    [[Paper]](https://arxiv.org/abs/2403.16257)
